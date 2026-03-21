@@ -1,90 +1,137 @@
-# Hi, I'm Sunil Reddy 👋
+<div align="center">
 
-### Senior Java Backend Engineer | Banking & Insurance Domain | 7+ Years
+# Sunil Reddy
 
-I build production-grade backend systems with a focus on **reliability, scalability, and clean architecture**.  
-Currently working in the **BFSI domain** — designing microservices, integrating AI/LLM APIs, and solving real concurrency and distributed systems problems.
+### Senior Java Backend Engineer
 
----
+**Banking · Insurance · Fintech · 7+ Years**
 
-## 🛠️ Tech Stack
-
-**Languages & Frameworks**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-**Databases & Caching**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Messaging & Resilience**  
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Resilience4j](https://img.shields.io/badge/Resilience4j-2C5F2E?style=for-the-badge&logoColor=white)
-
-**DevOps & Tools**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-**AI Integration**  
-![Groq](https://img.shields.io/badge/Groq_AI-FF6B35?style=for-the-badge&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logoColor=white)
-
----
-
-## 🚀 Top latest pinned Projects
-
-### 🏦 [Loan Application System](https://github.com/SunilReddy93/Loan-Application-System)
-> Production-grade microservices system for loan lifecycle management in the banking domain
-
-**What's inside:**
-- Microservices architecture with Netflix Eureka service discovery (tough not required in kubernetes setup)
-- Pessimistic row locking (`SELECT FOR UPDATE`) to prevent concurrent double-approval
-- Idempotency keys to eliminate duplicate loan applications
-- Redis caching + Bucket4j rate limiting + Resilience4j circuit breaker
-- Full Kubernetes deployment on minikube (Deployments, Services, ConfigMaps)
-- Complete loan lifecycle: `APPLIED → UNDER_REVIEW → APPROVED → DISBURSED → CLOSED`
-
-`Java` `Spring Boot` `MySQL` `Redis` `Docker` `Kubernetes` `Eureka` `Resilience4j` `Bucket4j` `JWT`
-
----
-
-### 🤖 [Claims Processing API](https://github.com/SunilReddy93/AI-Integrated-Claims-Processing-System)
-> AI-integrated, event-driven claims microservice for the insurance domain with real-time fraud detection
-
-**What's inside:**
-- Real-time fraud scoring via **Groq AI** (llama-3.3-70b-versatile) — LOW / MEDIUM / HIGH risk
-- Circuit breaker on AI calls — claim submission never fails if AI is down
-- Redis caching cuts repeated AI API calls by ~60%
-- Kafka event-driven notification pipeline — zero coupling between services
-- Idempotency keys + per-user rate limiting (Bucket4j)
-- Claim lifecycle: `SUBMITTED → UNDER_REVIEW → APPROVED → SETTLED / REJECTED`
-
-`Java` `Spring Boot` `MySQL` `Redis` `Kafka` `Groq AI` `Resilience4j` `OpenFeign` `Docker` `JWT`
-
----
-
-## 📊 What I Focus On
-
-```
-✅ Distributed Systems     — Microservices, service discovery, inter-service communication
-✅ Data Integrity          — Transactions, ACID, row locking, idempotency
-✅ Performance             — Redis caching, DB indexing, query optimization
-✅ Resilience              — Circuit breakers, retries, fallbacks, rate limiting
-✅ AI Integration          — LLM APIs, fraud detection, intelligent automation
-✅ DevOps                  — Docker, Kubernetes, CI/CD pipelines
-```
-
----
-
-## 📫 Let's Connect
+I design and build distributed backend systems that handle real financial workloads — concurrent transactions, fraud detection, event-driven pipelines, and AI-augmented decision making. My work sits at the intersection of enterprise Java engineering and applied AI integration.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunil-reddy-bengaluru/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunilreddy814@gmail.com)
 
+</div>
+
 ---
 
-*Currently open to Senior Java Backend Engineer opportunities in Banking, Insurance, and Fintech domains.*
+## What I Work On
+
+I specialise in the hard parts of backend engineering — designing systems that stay correct under concurrency, stay available under failure, and stay maintainable as they grow. Most of my production experience is in the BFSI domain, where data integrity and regulatory compliance are non-negotiable.
+
+Over the past year I've been going deep on AI integration — not surface-level API calls, but production patterns: RAG pipelines with vector search, agentic systems with tool-calling, circuit breakers on LLM calls, caching strategies for AI responses. The goal is AI that behaves predictably in a distributed system, not just a chatbot bolted onto an API.
+
+---
+
+## Tech Stack
+
+**Core**
+
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.x-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_AI_1.0-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Infrastructure**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+**AI & Resilience**
+
+![Groq](https://img.shields.io/badge/Groq_AI-FF6B35?style=for-the-badge&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
+![Resilience4j](https://img.shields.io/badge/Resilience4j-2C5F2E?style=for-the-badge&logoColor=white)
+
+---
+
+## Projects
+
+### 🧠 Agentic AI Claims Processing System
+**[→ View Repository](https://github.com/SunilReddy93/Agentic-AI-with-RAG-Claims-Processing-System)**
+
+> A microservices platform where an AI agent autonomously evaluates insurance claims using RAG — retrieving historical fraud cases, policy coverage rules, and compliance guidelines from a vector store before making a decision. No hardcoded business rules. The agent reasons through context and acts.
+
+**The architecture problem I solved:**
+
+Most AI integrations in this space are stateless — send claim text, get a risk score back. That doesn't scale when you need decisions grounded in your own historical data, auditable reasoning trails, and downstream action execution. I built a dedicated `claims-decision-engine` service that owns the entire AI reasoning pipeline, isolated from the claims submission service so each can evolve independently.
+
+**Technical highlights:**
+
+- **Spring AI 1.0 tool-calling** — agent has 7 annotated tools (3 RAG search, 4 action). `@Tool` descriptions drive LLM behaviour — the decision logic lives in the model's reasoning, not in application conditionals
+- **pgvector with HNSW index** — chose pgvector over Pinecone/Weaviate to avoid operational overhead; cosine similarity search across 768-dimension embeddings generated by Ollama locally
+- **Fully async pipeline** — `ai-claims-service` fires a non-blocking WebClient call to the decision engine with `.subscribe()`, returns the submission response immediately. Decision arrives out-of-band via email with complete agent reasoning
+- **Dual Kafka topics** — `claim-events` for submission notifications, `claim-decisions` for agent decision notifications. `notification-service` consumes both independently
+- **Resilience4j circuit breaker** on all Groq calls — rule-based fallback scoring if AI is unavailable, claim submission never blocked
+
+**Stack:** `Java 17` `Spring Boot 3.4` `Spring AI 1.0` `Groq llama-3.3-70b` `Ollama nomic-embed-text` `pgvector` `PostgreSQL` `Kafka` `Redis` `Resilience4j` `Docker Compose` `JWT`
+
+---
+
+### 🏦 Loan Application System
+**[→ View Repository](https://github.com/SunilReddy93/Loan-Application-System)**
+
+> A production-grade loan lifecycle management system built for the banking domain, designed around the concurrency and data integrity challenges that make financial systems genuinely hard to build correctly.
+
+**The architecture problem I solved:**
+
+Loan approval is a classic distributed systems problem — two concurrent requests approving the same loan simultaneously must not both succeed, and a user submitting the same application twice must not create duplicate records. I solved both with pessimistic locking at the database level and idempotency keys at the API level, then stress-tested both paths.
+
+**Technical highlights:**
+
+- **Pessimistic row locking** (`SELECT FOR UPDATE`) on loan approval — prevents double disbursement under concurrent load
+- **Idempotency keys** with unique constraint enforcement — duplicate submissions return the existing record, never create a new one
+- **Redis caching** on credit score lookups and eligibility results — eliminates repeated DB calls for the same user profile
+- **Bucket4j rate limiting** — per-user application limits enforced at the API gateway layer
+- **Full Kubernetes deployment** on minikube — Deployments, Services, ConfigMaps, PersistentVolumeClaims; proper resource limits and health probes
+- **Loan lifecycle state machine**: `APPLIED → UNDER_REVIEW → APPROVED → DISBURSED → CLOSED` with audit trail
+
+**Stack:** `Java 17` `Spring Boot` `MySQL` `Redis` `Docker` `Kubernetes` `Eureka` `Resilience4j` `Bucket4j` `JWT`
+
+---
+
+### 🤖 Claims Processing API
+**[→ View Repository](https://github.com/SunilReddy93/AI-Integrated-Claims-Processing-System)**
+
+> An event-driven insurance claims microservice with real-time AI fraud scoring. This was the foundation project before the agentic system — focused on reliable AI API integration patterns in a production microservice context.
+
+**Technical highlights:**
+
+- **Groq AI fraud scoring** (llama-3.3-70b-versatile) — structured prompt returns fraud risk (LOW/MEDIUM/HIGH), priority, and reasoning summary
+- **Circuit breaker with fallback** — if Groq is down, rule-based scoring kicks in automatically. Claim submission never fails due to AI unavailability
+- **Redis caching on AI responses** — identical claim descriptions return cached assessments, reducing Groq API calls by ~60%
+- **Kafka event pipeline** — `CLAIM_SUBMITTED`, `CLAIM_APPROVED`, `CLAIM_SETTLED` events trigger downstream notification service with zero coupling
+- **Idempotency + rate limiting** — prevents duplicate claims and abuse of the AI scoring endpoint
+
+**Stack:** `Java 17` `Spring Boot` `MySQL` `Redis` `Kafka` `Groq AI` `Resilience4j` `OpenFeign` `Docker` `JWT`
+
+---
+
+## Engineering Focus Areas
+
+```
+Distributed Systems      Microservices, service mesh, inter-service communication patterns
+Data Integrity           Transactions, ACID guarantees, row locking, idempotency at scale
+AI Integration           RAG pipelines, agentic systems, vector search, LLM reliability patterns
+Resilience Engineering   Circuit breakers, bulkheads, retries, graceful degradation
+Performance              Redis caching, DB indexing, query optimisation, connection pooling
+Infrastructure           Docker, Kubernetes, CI/CD, observability
+```
+
+---
+
+<div align="center">
+
+*Open to Senior Java Backend Engineer roles in Banking, Insurance, and Fintech.*
+
+</div>
