@@ -57,7 +57,7 @@ Over the past year I've been going deep on AI integration — not surface-level 
 
 ## Projects
 
-### 🧠 Agentic AI Claims Processing System
+### 🧠 Agentic AI + RAG Claims Processing System
 **[→ View Repository](https://github.com/SunilReddy93/Agentic-AI-with-RAG-Claims-Processing-System)**
 
 > A microservices platform where an AI agent autonomously evaluates insurance claims using RAG — retrieving historical fraud cases, policy coverage rules, and compliance guidelines from a vector store before making a decision. No hardcoded business rules. The agent reasons through context and acts.
@@ -75,6 +75,23 @@ Most AI integrations in this space are stateless — send claim text, get a risk
 - **Resilience4j circuit breaker** on all Groq calls — rule-based fallback scoring if AI is unavailable, claim submission never blocked
 
 **Stack:** `Java 17` `Spring Boot 3.4` `Spring AI 1.0` `Groq llama-3.3-70b` `Ollama nomic-embed-text` `pgvector` `PostgreSQL` `Kafka` `Redis` `Resilience4j` `Docker Compose` `JWT`
+
+---
+
+### 🤖 AI Integrated Claims Processing API
+**[→ View Repository](https://github.com/SunilReddy93/AI-Integrated-Claims-Processing-System)**
+
+> An event-driven insurance claims microservice with real-time AI fraud scoring. This was the foundation project before the agentic system — focused on reliable AI API integration patterns in a production microservice context.
+
+**Technical highlights:**
+
+- **Groq AI fraud scoring** (llama-3.3-70b-versatile) — structured prompt returns fraud risk (LOW/MEDIUM/HIGH), priority, and reasoning summary
+- **Circuit breaker with fallback** — if Groq is down, rule-based scoring kicks in automatically. Claim submission never fails due to AI unavailability
+- **Redis caching on AI responses** — identical claim descriptions return cached assessments, reducing Groq API calls by ~60%
+- **Kafka event pipeline** — `CLAIM_SUBMITTED`, `CLAIM_APPROVED`, `CLAIM_SETTLED` events trigger downstream notification service with zero coupling
+- **Idempotency + rate limiting** — prevents duplicate claims and abuse of the AI scoring endpoint
+
+**Stack:** `Java 17` `Spring Boot` `MySQL` `Redis` `Kafka` `Groq AI` `Resilience4j` `OpenFeign` `Docker` `JWT`
 
 ---
 
@@ -97,23 +114,6 @@ Loan approval is a classic distributed systems problem — two concurrent reques
 - **Loan lifecycle state machine**: `APPLIED → UNDER_REVIEW → APPROVED → DISBURSED → CLOSED` with audit trail
 
 **Stack:** `Java 17` `Spring Boot` `MySQL` `Redis` `Docker` `Kubernetes` `Eureka` `Resilience4j` `Bucket4j` `JWT`
-
----
-
-### 🤖 Claims Processing API
-**[→ View Repository](https://github.com/SunilReddy93/AI-Integrated-Claims-Processing-System)**
-
-> An event-driven insurance claims microservice with real-time AI fraud scoring. This was the foundation project before the agentic system — focused on reliable AI API integration patterns in a production microservice context.
-
-**Technical highlights:**
-
-- **Groq AI fraud scoring** (llama-3.3-70b-versatile) — structured prompt returns fraud risk (LOW/MEDIUM/HIGH), priority, and reasoning summary
-- **Circuit breaker with fallback** — if Groq is down, rule-based scoring kicks in automatically. Claim submission never fails due to AI unavailability
-- **Redis caching on AI responses** — identical claim descriptions return cached assessments, reducing Groq API calls by ~60%
-- **Kafka event pipeline** — `CLAIM_SUBMITTED`, `CLAIM_APPROVED`, `CLAIM_SETTLED` events trigger downstream notification service with zero coupling
-- **Idempotency + rate limiting** — prevents duplicate claims and abuse of the AI scoring endpoint
-
-**Stack:** `Java 17` `Spring Boot` `MySQL` `Redis` `Kafka` `Groq AI` `Resilience4j` `OpenFeign` `Docker` `JWT`
 
 ---
 
